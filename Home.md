@@ -1,1 +1,2 @@
-Welcome to the blueprints wiki!
+Welcome to http://www.bgphelp.com Configuration Wiki!
+
